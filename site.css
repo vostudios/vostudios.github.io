@@ -1,0 +1,27 @@
+/* Сайт VoStudios (GitHub Pages): политика конфиденциальности и страница студии */
+:root { --bg: #120d33; --card: rgba(255, 255, 255, 0.06); --text: #f3f0ff; --muted: #a9a3d6; --link: #8fd0ff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: radial-gradient(ellipse at 50% 0%, #2a1b66 0%, var(--bg) 55%, #07061a 100%) fixed;
+  color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+a { color: var(--link); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 820px; margin: 0 auto; padding: 18px 20px; }
+.brand { color: var(--text); text-decoration: none; font-size: 20px; letter-spacing: 0.02em; }
+.brand b { color: #ff9cf0; }
+.langs { display: flex; gap: 6px; }
+.langs a { padding: 4px 10px; border-radius: 10px; text-decoration: none; color: var(--muted); font-weight: 700; font-size: 14px; border: 1px solid transparent; }
+.langs a.on { color: var(--text); border-color: rgba(255, 255, 255, 0.3); background: var(--card); }
+main { max-width: 820px; margin: 0 auto; padding: 0 20px 24px; }
+.policy, .card { background: var(--card); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 18px; padding: 22px 24px; margin-bottom: 20px; }
+h1 { font-size: 26px; line-height: 1.25; margin: 0 0 4px; }
+h2 { font-size: 18px; margin: 22px 0 6px; }
+.meta { color: var(--muted); margin: 0 0 8px; font-size: 14px; }
+ul { padding-left: 22px; }
+.foot { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 20px 32px; }
+.game { display: flex; gap: 18px; align-items: center; }
+.game img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+.game h1 { margin: 0; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; }
+@media (max-width: 480px) { .policy, .card { padding: 18px 16px; } h1 { font-size: 22px; } .game img { width: 72px; height: 72px; } }
